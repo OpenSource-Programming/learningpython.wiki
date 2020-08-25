@@ -2,7 +2,7 @@ All group members who are part of Python learning process are required to follow
 
 https://www.youtube.com/watch?v=8DvywoWv6fI&t
 
-****Other Links for reference: ****
+**Other Links for reference: **
 ***
 
 
