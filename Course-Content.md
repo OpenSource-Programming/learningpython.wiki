@@ -14,4 +14,6 @@ https://wiki.python.org/moin/BeginnersGuide/NonProgrammers
 Free books including two on writing games in Python:
 http://inventwithpython.com
 
+Python Code Challenges:
+https://edabit.com/challenges
 
