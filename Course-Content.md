@@ -6,7 +6,7 @@ https://www.py4e.com/lessons
 
 |Duration|Course Content|Start date|End date|
 | --- | --- | --- | --- |
-
+|Week 1|Why Program?|44091|44098|
 
 
 
