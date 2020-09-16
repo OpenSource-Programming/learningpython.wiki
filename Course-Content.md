@@ -5,6 +5,7 @@ Exercises can be found at:
 https://www.py4e.com/lessons
 
 |Duration|Course Content|Start date|End date|
+| --- | --- | --- | --- |
 
 
 
