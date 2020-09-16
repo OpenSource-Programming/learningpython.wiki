@@ -4,6 +4,8 @@ https://www.youtube.com/watch?v=8DvywoWv6fI&t
 Exercises can be found at:
 https://www.py4e.com/lessons
 
+|Duration|Course Content|Start date|End date|
+
 
 
 
