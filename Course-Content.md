@@ -86,7 +86,7 @@ https://www.py4e.com/lessons
 |Week 12|Data Visualization - Code Sample: Gmane Data Retrieval|12-14-2020|12-21-2020|
 |Week 12|Data Visualization - Code Sample: Gmane Data Modeling|12-14-2020|12-21-2020|
 |Week 12|Data Visualization - Code Sample: Gmane Data Visualization|12-14-2020|12-21-2020|
-|Week 13|Project: Expense Management System. Create a Command line interface to Insert, Update, Delete expenses of a Family. Also capture Salary per Week and Calculate Balances and Savings for the Year|12-22-2020|01-05-2021|
+|Week 13|Project: Expense Management System. <br />Create a Command line interface to Insert, Update, Delete expenses of a Family. <br />Also capture Salary per Week and Calculate Balances and Savings for the Year|12-22-2020|01-05-2021|
 
 
 
