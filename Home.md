@@ -22,8 +22,9 @@ Pay attention.
 
 
 Below is our Codebuddies groups for September 2020 Training Program:
-|Group 1: |Ridita | Leo | Kisha | Todd |
+|Group No. |CodeBuddy 1 | CodeBuddy 2 | CodeBuddy 3 | CodeBuddy 4 |
 | --- | --- | --- | --- |--- | 
+|Group 1: |Ridita | Leo | Kisha | Todd |
 |Group 2:| Von| Jay| Aayush| Aryan |
 |Group 3:| Kara| Amber| John W| (Graeme) |
 |Group 4:| Melissa| Dani| Vanessa| (Mo) |
