@@ -5,7 +5,7 @@ https://www.youtube.com/watch?v=8DvywoWv6fI&t
 Exercises can be found at:
 https://www.py4e.com/lessons
 
-Sample naming convention: **mopen**_**py**_**helloworld**_**092020**.**py**
+Sample naming convention: mopen_py_helloworld_092020.py
 
 |Duration|Course Content|Start date|End date|
 | --- | --- | --- | --- |
